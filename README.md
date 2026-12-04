@@ -1,3 +1,6 @@
+### Note:
+- Amplify released new version for URP! (contains CORTAO etc) https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/amplify-occlusion-urp-434240?aid=1101lGti
+
 ### Installation
 Install as GIT Package in UnityPackageManager
 
