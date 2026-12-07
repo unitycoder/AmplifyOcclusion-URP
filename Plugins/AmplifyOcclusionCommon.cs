@@ -9,7 +9,7 @@ using UnityEngine.Profiling;
 using UnityEditor;
 #endif
 
-namespace AmplifyOcclusion
+namespace AmplifyOcclusionFork
 {
 
 public static class AmplifyOcclusionCommon

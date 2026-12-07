@@ -5,7 +5,7 @@ using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 
-namespace AmplifyOcclusion
+namespace AmplifyOcclusionFork
 {
     [VolumeComponentMenu("Amplify Creations/Amplify Occlusion V2")]
     public class AmplifyOcclusionVolume : VolumeComponent, IPostProcessComponent

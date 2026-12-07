@@ -8,7 +8,7 @@ using UnityEngine.Profiling;
 #if UNITY_EDITOR
 using UnityEditor;
 #endif
-using AmplifyOcclusion;
+using AmplifyOcclusionFork;
 
 [ExecuteAlways]
 [AddComponentMenu("Image Effects/Amplify Occlusion")]

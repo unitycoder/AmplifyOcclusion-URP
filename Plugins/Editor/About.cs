@@ -5,7 +5,7 @@ using UnityEngine;
 using UnityEditor;
 
 
-namespace AmplifyOcclusion
+namespace AmplifyOcclusionFork
 {
 public class About : EditorWindow
 {
